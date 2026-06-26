@@ -1,7 +1,6 @@
 # Hi, I'm Abel 
 
-Student & Tech Learner | Learning Web Development, AI, and building real projects. 
-##
+Student & Tech Learner | Learning Web Development, AI, and building real projects. <br>
 Someone who like learns everythings anywhere and everywhere.
 
 ## About Me
